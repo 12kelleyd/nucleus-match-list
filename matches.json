@@ -10,7 +10,7 @@
    "loc": "Mesa, Arizona",
    "section": "National",
    "sport": "USPSA",
-   "note": "Single Stack, Revolver, Limited 10, Production. Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "Single Stack, Revolver, Limited 10, Production",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "locap",
@@ -32,8 +32,7 @@
    "al": [
     "wssc",
     "speed shooting"
-   ],
-   "note": "From a third-party event listing; confirm with USPSA"
+   ]
   },
   {
    "name": "Carry Optics Nationals",
@@ -48,8 +47,7 @@
     "co nationals",
     "co nats",
     "carry optic nationals"
-   ],
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it"
+   ]
   },
   {
    "name": "MultiGun Nationals",
@@ -63,8 +61,7 @@
    "al": [
     "multi gun",
     "multigun"
-   ],
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it"
+   ]
   },
   {
    "name": "PCC Nationals",
@@ -74,7 +71,7 @@
    "loc": "Forest Lake, Minnesota",
    "section": "National",
    "sport": "USPSA",
-   "note": "with Mini-Rifle. Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "with Mini-Rifle",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "pcc",
@@ -94,8 +91,7 @@
     "us ipsc",
     "ipsc nats",
     "us nationals"
-   ],
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it"
+   ]
   },
   {
    "name": "Race Gun Nationals",
@@ -105,7 +101,7 @@
    "loc": "Cropwell, Alabama",
    "section": "National",
    "sport": "USPSA",
-   "note": "Limited Optics, Limited, Open. Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "Limited Optics, Limited, Open",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "racegun",
@@ -122,7 +118,7 @@
    "loc": "Marengo, Ohio",
    "section": "Level III",
    "sport": "USPSA",
-   "note": "USPSA lists Aug 3-8; PractiScore lists Aug 3-7. Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "USPSA lists Aug 3-8; PractiScore lists Aug 3-7",
    "url": "https://practiscore.com/2027-cardinal-cup",
    "al": [
     "cardinal",
@@ -140,8 +136,7 @@
    "url": "https://practiscore.com/2027-area-5-championship",
    "al": [
     "area5"
-   ],
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it"
+   ]
   },
   {
    "name": "Buckeye Blast",
@@ -154,8 +149,7 @@
    "al": [
     "ohio state buckeye blast",
     "buckeye"
-   ],
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it"
+   ]
   },
   {
    "name": "Illinois Sectional",
@@ -166,15 +160,14 @@
    "sport": "USPSA",
    "al": [
     "il sectional"
-   ],
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it"
+   ]
   },
   {
    "name": "Indiana State Championship",
    "hint": "2026: Sep 25, Chesterton, IN",
    "section": "State",
    "sport": "USPSA",
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "Dates unconfirmed",
    "al": [
     "in state",
     "indiana state"
@@ -185,7 +178,7 @@
    "hint": "2026: Jun 19, Wilmore, KY",
    "section": "State",
    "sport": "USPSA",
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "Dates unconfirmed",
    "al": [
     "bluegrass",
     "ky state",
@@ -197,7 +190,7 @@
    "hint": "2026: Sep 18, Dorr, MI",
    "section": "Sectional",
    "sport": "USPSA",
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "Dates unconfirmed",
    "al": [
     "mi sectional"
    ]
@@ -207,7 +200,7 @@
    "hint": "2026: Oct 9, West Bend, WI",
    "section": "Sectional",
    "sport": "USPSA",
-   "note": "Not verified (checked 2026-12-07); confirm before relying on it",
+   "note": "Dates unconfirmed",
    "al": [
     "wi sectional"
    ]
@@ -219,8 +212,7 @@
    "loc": "Hurricane, UT",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "BELT Defensive Circuit Regional 2",
@@ -229,8 +221,7 @@
    "loc": "Forest Lake, MN",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "PCSL Rifle Nationals",
@@ -239,8 +230,7 @@
    "loc": "Rapid City, SD",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "BELT Defensive Circuit Regional 3",
@@ -249,8 +239,7 @@
    "loc": "Bulger, PA",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "BELT Defensive Circuit Finale and Shoot-Off",
@@ -259,8 +248,7 @@
    "loc": "Whitewright, TX",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "PCSL LEO 2-Gun Championship",
@@ -269,8 +257,7 @@
    "loc": "Bland, MO",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "West Coast 2-Gun Championship",
@@ -279,8 +266,7 @@
    "loc": "Richmond, CA",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   },
   {
    "name": "PCSL 2-Gun Nationals",
@@ -289,8 +275,8 @@
    "loc": "Hurricane, UT",
    "section": "Major",
    "sport": "PCSL",
-   "url": "https://majors.pcsleague.com",
-   "note": "Read from the PCSL majors page on 2026-12-07"
+   "url": "https://majors.pcsleague.com"
   }
- ]
+ ],
+ "source": "Dates from Drew's research notes (USPSA Area and major pages, read in a normal browser/search), 2026-12-07. Claude Code could not open uspsa.org to re-check them."
 }
