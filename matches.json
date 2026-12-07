@@ -10,7 +10,7 @@
    "loc": "Mesa, Arizona",
    "section": "National",
    "sport": "USPSA",
-   "note": "Single Stack, Revolver, Limited 10, Production",
+   "note": "Single Stack, Revolver, Limited 10, Production. USPSA's announcement says Apr 14-18; its match list shows Apr 21-25. Confirm before travel",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "locap",
@@ -47,7 +47,8 @@
     "co nationals",
     "co nats",
     "carry optic nationals"
-   ]
+   ],
+   "note": "Jun 23-27 on both USPSA's announcement and match list"
   },
   {
    "name": "MultiGun Nationals",
@@ -61,7 +62,8 @@
    "al": [
     "multi gun",
     "multigun"
-   ]
+   ],
+   "note": "USPSA's announcement says Jul 16-18; its match list shows Jul 14-18. Confirm before travel"
   },
   {
    "name": "PCC Nationals",
@@ -71,7 +73,7 @@
    "loc": "Forest Lake, Minnesota",
    "section": "National",
    "sport": "USPSA",
-   "note": "with Mini-Rifle",
+   "note": "With Mini-Rifle. USPSA's announcement says Sep 17-19; its match list shows Sep 15-19. Confirm before travel",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "pcc",
@@ -101,7 +103,7 @@
    "loc": "Cropwell, Alabama",
    "section": "National",
    "sport": "USPSA",
-   "note": "Limited Optics, Limited, Open",
+   "note": "Limited Optics, Limited, Open. USPSA's match list shows the host range as Pell City, Alabama; the announcement says Cropwell. Confirm before travel",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "racegun",
@@ -115,11 +117,11 @@
    "start": "2027-08-03",
    "end": "2027-08-08",
    "club": "Cardinal Practical Shooters",
-   "loc": "Marengo, Ohio",
+   "loc": "3547 County Rd 225, Marengo, Ohio",
    "section": "Level III",
    "sport": "USPSA",
-   "note": "USPSA lists Aug 3-8; PractiScore lists Aug 3-7",
-   "url": "https://practiscore.com/2027-cardinal-cup",
+   "note": "USPSA lists Aug 3-8; PractiScore may show Aug 3-7. Confirmed on USPSA's listing 2026-12-07",
+   "url": "https://practiscore.com/2027-cardinal-cup/register",
    "al": [
     "cardinal",
     "cup"
@@ -136,20 +138,23 @@
    "url": "https://practiscore.com/2027-area-5-championship",
    "al": [
     "area5"
-   ]
+   ],
+   "note": "Confirmed on USPSA's major list and Area 5 page 2026-12-07 (2026 Cheely Custom Gunworks Area 5 is the same host). The two listings give different street numbers for the club; check before travel"
   },
   {
    "name": "Buckeye Blast",
    "start": "2027-05-20",
    "end": "2027-05-23",
-   "loc": "Ohio",
+   "loc": "Marengo, Ohio",
    "section": "Level II",
    "sport": "USPSA",
    "url": "https://practiscore.com/2027-ohio-state-buckeye-blast",
    "al": [
     "ohio state buckeye blast",
     "buckeye"
-   ]
+   ],
+   "club": "Cardinal Practical Shooters",
+   "note": "Level II, listed by USPSA as the Ohio State Buckeye Blast. Confirmed 2026-12-07"
   },
   {
    "name": "Illinois Sectional",
@@ -160,7 +165,9 @@
    "sport": "USPSA",
    "al": [
     "il sectional"
-   ]
+   ],
+   "club": "Central Illinois Practical Shooters",
+   "note": "USPSA lists the start date Aug 20 (Vortex Optics Illinois Sectional); the end date is from Drew's research"
   },
   {
    "name": "Indiana State Championship",
@@ -187,13 +194,16 @@
   },
   {
    "name": "Michigan Sectional",
-   "hint": "2026: Sep 18, Dorr, MI",
    "section": "Sectional",
    "sport": "USPSA",
-   "note": "Dates unconfirmed",
+   "note": "Dates from a USPSA listing 2026-12-07; check the PractiScore page for the registration link",
    "al": [
     "mi sectional"
-   ]
+   ],
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "club": "Southkent Sportsmans Club",
+   "loc": "Dorr, Michigan"
   },
   {
    "name": "Wisconsin Sectional Championship",
@@ -278,5 +288,5 @@
    "url": "https://majors.pcsleague.com"
   }
  ],
- "source": "Dates from Drew's research notes (USPSA Area and major pages, read in a normal browser/search), 2026-12-07. Claude Code could not open uspsa.org to re-check them."
+ "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes."
 }
