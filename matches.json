@@ -1,0 +1,29 @@
+{
+  "updated": "2026-12-07",
+  "live": true,
+  "matches": [
+    { "name": "LoCap Nationals", "start": "2027-04-14", "end": "2027-04-18", "club": "Rio Salado Sportsman's Club", "loc": "Mesa, Arizona", "section": "National", "sport": "USPSA", "note": "Single Stack, Revolver, Limited 10, Production", "url": "https://uspsa.org/announcement/1051", "al": ["locap", "lo cap", "single stack nationals", "revolver nationals", "production nationals"] },
+    { "name": "World Speed Shooting Championship", "start": "2027-06-09", "end": "2027-06-13", "club": "CMP Talladega Marksmanship Park", "loc": "Talladega, Alabama", "section": "National", "sport": "USPSA", "url": "https://uspsa.org/announcement/1051", "al": ["wssc", "speed shooting"] },
+    { "name": "Carry Optics Nationals", "start": "2027-06-23", "end": "2027-06-27", "club": "Brocks Gap Training Center", "loc": "Cropwell, Alabama", "section": "National", "sport": "USPSA", "url": "https://uspsa.org/announcement/1051", "al": ["co nationals", "co nats", "carry optic nationals"] },
+    { "name": "MultiGun Nationals", "start": "2027-07-16", "end": "2027-07-18", "club": "Forest Lake Sportsmen's Club", "loc": "Forest Lake, Minnesota", "section": "National", "sport": "USPSA", "url": "https://uspsa.org/announcement/1051", "al": ["multi gun", "multigun"] },
+    { "name": "PCC Nationals", "start": "2027-09-17", "end": "2027-09-19", "club": "Forest Lake Sportsmen's Club", "loc": "Forest Lake, Minnesota", "section": "National", "sport": "USPSA", "note": "with Mini-Rifle", "url": "https://uspsa.org/announcement/1051", "al": ["pcc", "mini rifle"] },
+    { "name": "IPSC Nationals", "start": "2027-09-30", "end": "2027-10-03", "club": "Greater Pittsburgh Gun Club", "loc": "Bulger, Pennsylvania", "section": "National", "sport": "USPSA", "url": "https://uspsa.org/announcement/1051", "al": ["us ipsc", "ipsc nats", "us nationals"] },
+    { "name": "Race Gun Nationals", "start": "2027-10-13", "end": "2027-10-17", "club": "Brocks Gap Training Center", "loc": "Cropwell, Alabama", "section": "National", "sport": "USPSA", "note": "Limited Optics, Limited, Open", "url": "https://uspsa.org/announcement/1051", "al": ["racegun", "race gun", "rg nationals", "open nationals"] },
+    { "name": "Cardinal Cup", "start": "2027-08-03", "end": "2027-08-08", "club": "Cardinal Practical Shooters", "loc": "Marengo, Ohio", "section": "Level III", "sport": "USPSA", "note": "USPSA lists Aug 3-8; PractiScore lists Aug 3-7", "url": "https://practiscore.com/2027-cardinal-cup", "al": ["cardinal", "cup"] },
+    { "name": "Area 5 Championship", "start": "2027-07-22", "end": "2027-07-25", "club": "Oak Hill Gun Club", "loc": "Lyons, Michigan", "section": "Area", "sport": "USPSA", "url": "https://practiscore.com/2027-area-5-championship", "al": ["area5"] },
+    { "name": "Buckeye Blast", "start": "2027-05-20", "end": "2027-05-23", "loc": "Ohio", "section": "Level II", "sport": "USPSA", "url": "https://practiscore.com/2027-ohio-state-buckeye-blast", "al": ["ohio state buckeye blast", "buckeye"] },
+    { "name": "Illinois Sectional", "start": "2027-08-20", "end": "2027-08-22", "loc": "Havana, Illinois", "section": "Sectional", "sport": "USPSA", "al": ["il sectional"] },
+    { "name": "Indiana State Championship", "hint": "2026: Sep 25, Chesterton, IN", "section": "State", "sport": "USPSA", "note": "Dates unconfirmed", "al": ["in state", "indiana state"] },
+    { "name": "Kentucky Bluegrass State Championship", "hint": "2026: Jun 19, Wilmore, KY", "section": "State", "sport": "USPSA", "note": "Dates unconfirmed", "al": ["bluegrass", "ky state", "kentucky state"] },
+    { "name": "Michigan Sectional", "hint": "2026: Sep 18, Dorr, MI", "section": "Sectional", "sport": "USPSA", "note": "Dates unconfirmed", "al": ["mi sectional"] },
+    { "name": "Wisconsin Sectional Championship", "hint": "2026: Oct 9, West Bend, WI", "section": "Sectional", "sport": "USPSA", "note": "Dates unconfirmed", "al": ["wi sectional"] },
+    { "name": "BELT Defensive Circuit Regional 1", "start": "2027-02-25", "end": "2027-02-25", "loc": "Hurricane, UT", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "BELT Defensive Circuit Regional 2", "start": "2027-06-03", "end": "2027-06-03", "loc": "Forest Lake, MN", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "PCSL Rifle Nationals", "start": "2027-07-23", "end": "2027-07-23", "loc": "Rapid City, SD", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "BELT Defensive Circuit Regional 3", "start": "2027-08-13", "end": "2027-08-13", "loc": "Bulger, PA", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "BELT Defensive Circuit Finale and Shoot-Off", "start": "2027-09-03", "end": "2027-09-03", "loc": "Whitewright, TX", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "PCSL LEO 2-Gun Championship", "start": "2027-10-09", "end": "2027-10-09", "loc": "Bland, MO", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "West Coast 2-Gun Championship", "start": "2027-10-22", "end": "2027-10-22", "loc": "Richmond, CA", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" },
+    { "name": "PCSL 2-Gun Nationals", "start": "2027-11-05", "end": "2027-11-05", "loc": "Hurricane, UT", "section": "Major", "sport": "PCSL", "url": "https://majors.pcsleague.com" }
+  ]
+}
