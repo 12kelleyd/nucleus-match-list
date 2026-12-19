@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-19",
  "live": true,
  "matches": [
   {
@@ -10,7 +10,7 @@
    "loc": "Mesa, Arizona",
    "section": "National",
    "sport": "USPSA",
-   "note": "Single Stack, Revolver, Limited 10, Production. USPSA's announcement says Apr 14-18; its match list shows Apr 21-25. Confirm before travel",
+   "note": "Single Stack, Revolver, Limited 10, Production. USPSA's match list (checked 2026-12-19) now shows an Apr 14 start, matching the announcement's Apr 14-18. Confirm before travel",
    "url": "https://uspsa.org/announcement/1051",
    "al": [
     "locap",
@@ -48,7 +48,7 @@
     "co nats",
     "carry optic nationals"
    ],
-   "note": "Jun 23-27 on both USPSA's announcement and match list"
+   "note": "Jun 23-27 on both USPSA's announcement and match list. The match list shows the host as Pell City, Alabama; the announcement says Cropwell. Confirm before travel"
   },
   {
    "name": "MultiGun Nationals",
@@ -82,7 +82,7 @@
   },
   {
    "name": "IPSC Nationals",
-   "start": "2027-09-30",
+   "start": "2027-09-28",
    "end": "2027-10-03",
    "club": "Greater Pittsburgh Gun Club",
    "loc": "Bulger, Pennsylvania",
@@ -93,7 +93,8 @@
     "us ipsc",
     "ipsc nats",
     "us nationals"
-   ]
+   ],
+   "note": "USPSA's match list shows a Sep 28 start; USPSA's earlier announcement showed Sep 30. Longer window used. Confirm before travel"
   },
   {
    "name": "Race Gun Nationals",
@@ -185,12 +186,14 @@
    "hint": "2026: Jun 19, Wilmore, KY",
    "section": "State",
    "sport": "USPSA",
-   "note": "Dates unconfirmed",
+   "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows a Jun 18, 2027 start (listed as 2027 Bluegrass USPSA State Championship); no end date seen, so dates are not set yet",
    "al": [
     "bluegrass",
     "ky state",
     "kentucky state"
-   ]
+   ],
+   "club": "Blue Grass Sportsmen's League",
+   "loc": "Wilmore, Kentucky"
   },
   {
    "name": "Michigan Sectional",
@@ -286,7 +289,30 @@
    "section": "Major",
    "sport": "PCSL",
    "url": "https://majors.pcsleague.com"
+  },
+  {
+   "name": "Northern Illinois Sectional",
+   "section": "Sectional",
+   "sport": "USPSA",
+   "club": "Northern Illinois Section",
+   "loc": "Waterman, Illinois",
+   "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows a May 28, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "northern illinois",
+    "n il sectional"
+   ]
+  },
+  {
+   "name": "Battle for the North Coast",
+   "section": "Sectional",
+   "sport": "USPSA",
+   "club": "Crooked Creek Pistol League",
+   "loc": "Hartsgrove, Ohio",
+   "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows an Aug 26, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "north coast"
+   ]
   }
  ],
- "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes."
+ "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown)."
 }
