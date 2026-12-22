@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "live": true,
  "matches": [
   {
@@ -312,7 +312,97 @@
    "al": [
     "north coast"
    ]
+  },
+  {
+   "name": "Area 4 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Area 4 USPSA/IPSC",
+   "loc": "Whitewright, Texas",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a May 13, 2027 start (listed as 2027 Area 4 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area4"
+   ]
+  },
+  {
+   "name": "Area 1 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Magic City Action Shooters",
+   "loc": "Billings, Montana",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jun 17, 2027 start (listed as 2027 Berry's Area 1 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area1"
+   ]
+  },
+  {
+   "name": "Area 8 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Ontelaunee Rod & Gun Club",
+   "loc": "New Tripoli, Pennsylvania",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jul 29, 2027 start (listed as 2027 Area 8 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area8"
+   ]
+  },
+  {
+   "name": "Area 7 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Cheshire County Action Pistol",
+   "loc": "Keene, New Hampshire",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Aug 26, 2027 start (listed as 2027 S3 Range Carts Area 7 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area7"
+   ]
+  },
+  {
+   "name": "Area 3 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Prairie Thunder",
+   "loc": "Piedmont, South Dakota",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Aug 26, 2027 start (listed as 2027 USPSA Area 3 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area3"
+   ]
+  },
+  {
+   "name": "Area 6 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Area 6 USPSA/IPSC",
+   "loc": "Talladega, Alabama",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Sep 8, 2027 start (listed as Masterpiece Arms 2027 Area 6 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area6"
+   ]
+  },
+  {
+   "name": "Area 2 Championship",
+   "section": "Area",
+   "sport": "USPSA",
+   "club": "Rio Salado Practical Pistol",
+   "loc": "Mesa, Arizona",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Nov 10, 2027 start (listed as IWI 2027 Desert Classic Area 2 Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "area2",
+    "desert classic"
+   ]
+  },
+  {
+   "name": "Florida State Championship",
+   "section": "State",
+   "sport": "USPSA",
+   "club": "Extreme GM",
+   "loc": "New Smyrna Beach, Florida",
+   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jan 14, 2027 start (listed as 2027 USPSA Florida State Championship); no end date seen, so dates are not set yet",
+   "al": [
+    "fl state",
+    "florida state"
+   ]
   }
  ],
- "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown)."
+ "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown)."
 }
