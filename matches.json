@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "live": true,
  "matches": [
   {
@@ -402,7 +402,103 @@
     "fl state",
     "florida state"
    ]
+  },
+  {
+   "name": "California State Championship",
+   "club": "Richmond Rod & Gun Club",
+   "loc": "Richmond, California",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 2 page (read 2026-12-23) lists \"Return to Alcatraz - 2027 California State Championship\" with a Jun 10, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "california state",
+    "cal state",
+    "alcatraz"
+   ]
+  },
+  {
+   "name": "Colorado State Championship",
+   "club": "SoCo Practical Shooters",
+   "loc": "Colorado Springs, Colorado",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 2 page (read 2026-12-23) lists \"2027 Battle at the Peak Colorado State USPSA Championship\" with a Jul 29, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "colorado state",
+    "battle at the peak"
+   ]
+  },
+  {
+   "name": "Utah State Championship",
+   "club": "Salt Lake Practical Shooting Assn.",
+   "loc": "Salt Lake City, Utah",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 1 page (read 2026-12-23) lists \"Berry's 2027 Utah State Championship\" with a Sep 2, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "utah state"
+   ]
+  },
+  {
+   "name": "Alabama State Championship",
+   "club": "Talladega Practical Shooters",
+   "loc": "Talladega, Alabama",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-23) lists \"2027 Alabama State USPSA Championship\" with a Apr 29, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "alabama state",
+    "al state"
+   ]
+  },
+  {
+   "name": "Georgia State Championship",
+   "club": "Iron Ridge at South River",
+   "loc": "Covington, Georgia",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-23) lists \"2027 Fall Peach Classic - Georgia State Championship\" with a Sep 24, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "georgia state",
+    "fall peach classic"
+   ]
+  },
+  {
+   "name": "Maryland State Championship",
+   "club": "Thurmont Conservation and Sportsmen Club",
+   "loc": "Thurmont, Maryland",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 8 page (read 2026-12-23) lists \"2027 CSRG Maryland State USPSA Championship\" with a Sep 10, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "maryland state",
+    "csrg"
+   ]
+  },
+  {
+   "name": "Lone Star State Championship",
+   "club": "Lake Forest Practical Shooting Club",
+   "loc": "Ladonia, Texas",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 4 page (read 2026-12-23) lists \"2027 Lone Star State Championship\" with a Jun 11, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "lone star",
+    "texas lone star"
+   ]
+  },
+  {
+   "name": "Texas IPSC Championship",
+   "club": "Lake Forest Practical Shooting Club",
+   "loc": "Ladonia, Texas",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA Area 4 page (read 2026-12-23) lists \"2027 POV Nutrition Texas IPSC Championship\" with a Mar 11, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "texas ipsc",
+    "texas state"
+   ]
   }
  ],
- "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown)."
+ "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-23: added 8 state championships from the USPSA Area 1, 2, 4, 6 and 8 pages as read by web fetch (start dates only; some page copies were retrieved 2026-12-22)."
 }
