@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "live": true,
  "matches": [
   {
@@ -498,7 +498,101 @@
     "texas ipsc",
     "texas state"
    ]
+  },
+  {
+   "name": "Hawaii State Championship",
+   "club": "Valley Isle Sport Shooters Club Inc",
+   "loc": "Lahaina, Hawaii",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"VISSC 2027 USPSA Hawaii State Championship\" with a Mar 20, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "hawaii state",
+    "vissc"
+   ]
+  },
+  {
+   "name": "South Carolina Section Championship",
+   "club": "South Carolina Section",
+   "loc": "Belton, South Carolina",
+   "section": "Sectional",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"2027 South Carolina Section Championship presented by Curated Arms\" with a Apr 15, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "sc section",
+    "south carolina"
+   ]
+  },
+  {
+   "name": "Texas State Open Championship",
+   "club": "Generation Practical Shooters",
+   "loc": "Wallis, Texas",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Texas State Open Championship\" with a Apr 23, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "texas open",
+    "texas state open"
+   ]
+  },
+  {
+   "name": "Idaho Sectional Championship",
+   "club": "Idaho Society Of Practical Shooters",
+   "loc": "Nampa, Idaho",
+   "section": "Sectional",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Snake River Showdown - Idaho Sectional Championship\" with a May 14, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "snake river showdown",
+    "idaho sectional"
+   ]
+  },
+  {
+   "name": "New Hampshire State Championship",
+   "club": "Sig Sauer Academy",
+   "loc": "Epping, New Hampshire",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"New Hampshire State Championship 2027\" with a May 28, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "nh state"
+   ]
+  },
+  {
+   "name": "Maine State Championship",
+   "club": "Hampden Rifle & Pistol Club, Inc.",
+   "loc": "Hampden, Maine",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Maine State Championship: an \"IPSC style\" USPSA Match\" with a Jun 5, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "maine state"
+   ]
+  },
+  {
+   "name": "Lone Star State Steel Championship",
+   "club": "East Texas Rifle & Pistol Club",
+   "loc": "Longview, Texas",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Lone Star State Steel Championship\" with a Oct 22, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "lone star steel",
+    "steel championship"
+   ]
+  },
+  {
+   "name": "Delaware State Championship",
+   "club": "Bridgeville Gun Club",
+   "loc": "Bridgeville, Delaware",
+   "section": "State",
+   "sport": "USPSA",
+   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"2027 Go Fast Don't Suck Delaware State USPSA Championship\" with a Oct 29, 2027 start; no end date seen, so dates are not set yet",
+   "al": [
+    "delaware state",
+    "go fast dont suck"
+   ]
   }
  ],
- "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-23: added 8 state championships from the USPSA Area 1, 2, 4, 6 and 8 pages as read by web fetch (start dates only; some page copies were retrieved 2026-12-22)."
+ "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-23: added 8 state championships from the USPSA Area 1, 2, 4, 6 and 8 pages as read by web fetch (start dates only; some page copies were retrieved 2026-12-22). Updated 2026-12-24: added 8 more state and sectional championships from the USPSA major match list as read by web fetch (start dates only; no end dates were shown; page copy retrieved 2026-12-23)."
 }
