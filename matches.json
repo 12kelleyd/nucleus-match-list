@@ -1,598 +1,770 @@
 {
- "updated": "2026-12-24",
- "live": true,
- "matches": [
-  {
-   "name": "LoCap Nationals",
-   "start": "2027-04-14",
-   "end": "2027-04-18",
-   "club": "Rio Salado Sportsman's Club",
-   "loc": "Mesa, Arizona",
-   "section": "National",
-   "sport": "USPSA",
-   "note": "Single Stack, Revolver, Limited 10, Production. USPSA's match list (checked 2026-12-19) now shows an Apr 14 start, matching the announcement's Apr 14-18. Confirm before travel",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "locap",
-    "lo cap",
-    "single stack nationals",
-    "revolver nationals",
-    "production nationals"
-   ]
-  },
-  {
-   "name": "World Speed Shooting Championship",
-   "start": "2027-06-09",
-   "end": "2027-06-13",
-   "club": "CMP Talladega Marksmanship Park",
-   "loc": "Talladega, Alabama",
-   "section": "National",
-   "sport": "USPSA",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "wssc",
-    "speed shooting"
-   ]
-  },
-  {
-   "name": "Carry Optics Nationals",
-   "start": "2027-06-23",
-   "end": "2027-06-27",
-   "club": "Brocks Gap Training Center",
-   "loc": "Cropwell, Alabama",
-   "section": "National",
-   "sport": "USPSA",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "co nationals",
-    "co nats",
-    "carry optic nationals"
-   ],
-   "note": "Jun 23-27 on both USPSA's announcement and match list. The match list shows the host as Pell City, Alabama; the announcement says Cropwell. Confirm before travel"
-  },
-  {
-   "name": "MultiGun Nationals",
-   "start": "2027-07-16",
-   "end": "2027-07-18",
-   "club": "Forest Lake Sportsmen's Club",
-   "loc": "Forest Lake, Minnesota",
-   "section": "National",
-   "sport": "USPSA",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "multi gun",
-    "multigun"
-   ],
-   "note": "USPSA's announcement says Jul 16-18; its match list shows Jul 14-18. Confirm before travel"
-  },
-  {
-   "name": "PCC Nationals",
-   "start": "2027-09-17",
-   "end": "2027-09-19",
-   "club": "Forest Lake Sportsmen's Club",
-   "loc": "Forest Lake, Minnesota",
-   "section": "National",
-   "sport": "USPSA",
-   "note": "With Mini-Rifle. USPSA's announcement says Sep 17-19; its match list shows Sep 15-19. Confirm before travel",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "pcc",
-    "mini rifle"
-   ]
-  },
-  {
-   "name": "IPSC Nationals",
-   "start": "2027-09-28",
-   "end": "2027-10-03",
-   "club": "Greater Pittsburgh Gun Club",
-   "loc": "Bulger, Pennsylvania",
-   "section": "National",
-   "sport": "USPSA",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "us ipsc",
-    "ipsc nats",
-    "us nationals"
-   ],
-   "note": "USPSA's match list shows a Sep 28 start; USPSA's earlier announcement showed Sep 30. Longer window used. Confirm before travel"
-  },
-  {
-   "name": "Race Gun Nationals",
-   "start": "2027-10-13",
-   "end": "2027-10-17",
-   "club": "Brocks Gap Training Center",
-   "loc": "Cropwell, Alabama",
-   "section": "National",
-   "sport": "USPSA",
-   "note": "Limited Optics, Limited, Open. USPSA's match list shows the host range as Pell City, Alabama; the announcement says Cropwell. Confirm before travel",
-   "url": "https://uspsa.org/announcement/1051",
-   "al": [
-    "racegun",
-    "race gun",
-    "rg nationals",
-    "open nationals"
-   ]
-  },
-  {
-   "name": "Cardinal Cup",
-   "start": "2027-08-03",
-   "end": "2027-08-08",
-   "club": "Cardinal Practical Shooters",
-   "loc": "3547 County Rd 225, Marengo, Ohio",
-   "section": "Level III",
-   "sport": "USPSA",
-   "note": "USPSA lists Aug 3-8; PractiScore may show Aug 3-7. Confirmed on USPSA's listing 2026-12-07",
-   "url": "https://practiscore.com/2027-cardinal-cup/register",
-   "al": [
-    "cardinal",
-    "cup"
-   ]
-  },
-  {
-   "name": "Area 5 Championship",
-   "start": "2027-07-22",
-   "end": "2027-07-25",
-   "club": "Oak Hill Gun Club",
-   "loc": "Lyons, Michigan",
-   "section": "Area",
-   "sport": "USPSA",
-   "url": "https://practiscore.com/2027-area-5-championship",
-   "al": [
-    "area5"
-   ],
-   "note": "Confirmed on USPSA's major list and Area 5 page 2026-12-07 (2026 Cheely Custom Gunworks Area 5 is the same host). The two listings give different street numbers for the club; check before travel"
-  },
-  {
-   "name": "Buckeye Blast",
-   "start": "2027-05-20",
-   "end": "2027-05-23",
-   "loc": "Marengo, Ohio",
-   "section": "Level II",
-   "sport": "USPSA",
-   "url": "https://practiscore.com/2027-ohio-state-buckeye-blast",
-   "al": [
-    "ohio state buckeye blast",
-    "buckeye"
-   ],
-   "club": "Cardinal Practical Shooters",
-   "note": "Level II, listed by USPSA as the Ohio State Buckeye Blast. Confirmed 2026-12-07"
-  },
-  {
-   "name": "Illinois Sectional",
-   "start": "2027-08-20",
-   "end": "2027-08-22",
-   "loc": "Havana, Illinois",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "al": [
-    "il sectional"
-   ],
-   "club": "Central Illinois Practical Shooters",
-   "note": "USPSA lists the start date Aug 20 (Vortex Optics Illinois Sectional); the end date is from Drew's research"
-  },
-  {
-   "name": "Indiana State Championship",
-   "hint": "2026: Sep 25, Chesterton, IN",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed",
-   "al": [
-    "in state",
-    "indiana state"
-   ]
-  },
-  {
-   "name": "Kentucky Bluegrass State Championship",
-   "hint": "2026: Jun 19, Wilmore, KY",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows a Jun 18, 2027 start (listed as 2027 Bluegrass USPSA State Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "bluegrass",
-    "ky state",
-    "kentucky state"
-   ],
-   "club": "Blue Grass Sportsmen's League",
-   "loc": "Wilmore, Kentucky"
-  },
-  {
-   "name": "Michigan Sectional",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "note": "Dates from a USPSA listing 2026-12-07; check the PractiScore page for the registration link",
-   "al": [
-    "mi sectional"
-   ],
-   "start": "2027-09-17",
-   "end": "2027-09-19",
-   "club": "Southkent Sportsmans Club",
-   "loc": "Dorr, Michigan"
-  },
-  {
-   "name": "Wisconsin Sectional Championship",
-   "hint": "2026: Oct 9, West Bend, WI",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed",
-   "al": [
-    "wi sectional"
-   ]
-  },
-  {
-   "name": "BELT Defensive Circuit Regional 1",
-   "start": "2027-02-25",
-   "end": "2027-02-25",
-   "loc": "Hurricane, UT",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "BELT Defensive Circuit Regional 2",
-   "start": "2027-06-03",
-   "end": "2027-06-03",
-   "loc": "Forest Lake, MN",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "PCSL Rifle Nationals",
-   "start": "2027-07-23",
-   "end": "2027-07-23",
-   "loc": "Rapid City, SD",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "BELT Defensive Circuit Regional 3",
-   "start": "2027-08-13",
-   "end": "2027-08-13",
-   "loc": "Bulger, PA",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "BELT Defensive Circuit Finale and Shoot-Off",
-   "start": "2027-09-03",
-   "end": "2027-09-03",
-   "loc": "Whitewright, TX",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "PCSL LEO 2-Gun Championship",
-   "start": "2027-10-09",
-   "end": "2027-10-09",
-   "loc": "Bland, MO",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "West Coast 2-Gun Championship",
-   "start": "2027-10-22",
-   "end": "2027-10-22",
-   "loc": "Richmond, CA",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "PCSL 2-Gun Nationals",
-   "start": "2027-11-05",
-   "end": "2027-11-05",
-   "loc": "Hurricane, UT",
-   "section": "Major",
-   "sport": "PCSL",
-   "url": "https://majors.pcsleague.com"
-  },
-  {
-   "name": "Northern Illinois Sectional",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "club": "Northern Illinois Section",
-   "loc": "Waterman, Illinois",
-   "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows a May 28, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "northern illinois",
-    "n il sectional"
-   ]
-  },
-  {
-   "name": "Battle for the North Coast",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "club": "Crooked Creek Pistol League",
-   "loc": "Hartsgrove, Ohio",
-   "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows an Aug 26, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "north coast"
-   ]
-  },
-  {
-   "name": "Area 4 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Area 4 USPSA/IPSC",
-   "loc": "Whitewright, Texas",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a May 13, 2027 start (listed as 2027 Area 4 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area4"
-   ]
-  },
-  {
-   "name": "Area 1 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Magic City Action Shooters",
-   "loc": "Billings, Montana",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jun 17, 2027 start (listed as 2027 Berry's Area 1 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area1"
-   ]
-  },
-  {
-   "name": "Area 8 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Ontelaunee Rod & Gun Club",
-   "loc": "New Tripoli, Pennsylvania",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jul 29, 2027 start (listed as 2027 Area 8 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area8"
-   ]
-  },
-  {
-   "name": "Area 7 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Cheshire County Action Pistol",
-   "loc": "Keene, New Hampshire",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Aug 26, 2027 start (listed as 2027 S3 Range Carts Area 7 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area7"
-   ]
-  },
-  {
-   "name": "Area 3 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Prairie Thunder",
-   "loc": "Piedmont, South Dakota",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Aug 26, 2027 start (listed as 2027 USPSA Area 3 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area3"
-   ]
-  },
-  {
-   "name": "Area 6 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Area 6 USPSA/IPSC",
-   "loc": "Talladega, Alabama",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Sep 8, 2027 start (listed as Masterpiece Arms 2027 Area 6 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area6"
-   ]
-  },
-  {
-   "name": "Area 2 Championship",
-   "section": "Area",
-   "sport": "USPSA",
-   "club": "Rio Salado Practical Pistol",
-   "loc": "Mesa, Arizona",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Nov 10, 2027 start (listed as IWI 2027 Desert Classic Area 2 Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "area2",
-    "desert classic"
-   ]
-  },
-  {
-   "name": "Florida State Championship",
-   "section": "State",
-   "sport": "USPSA",
-   "club": "Extreme GM",
-   "loc": "New Smyrna Beach, Florida",
-   "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jan 14, 2027 start (listed as 2027 USPSA Florida State Championship); no end date seen, so dates are not set yet",
-   "al": [
-    "fl state",
-    "florida state"
-   ]
-  },
-  {
-   "name": "California State Championship",
-   "club": "Richmond Rod & Gun Club",
-   "loc": "Richmond, California",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 2 page (read 2026-12-23) lists \"Return to Alcatraz - 2027 California State Championship\" with a Jun 10, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "california state",
-    "cal state",
-    "alcatraz"
-   ]
-  },
-  {
-   "name": "Colorado State Championship",
-   "club": "SoCo Practical Shooters",
-   "loc": "Colorado Springs, Colorado",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 2 page (read 2026-12-23) lists \"2027 Battle at the Peak Colorado State USPSA Championship\" with a Jul 29, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "colorado state",
-    "battle at the peak"
-   ]
-  },
-  {
-   "name": "Utah State Championship",
-   "club": "Salt Lake Practical Shooting Assn.",
-   "loc": "Salt Lake City, Utah",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 1 page (read 2026-12-23) lists \"Berry's 2027 Utah State Championship\" with a Sep 2, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "utah state"
-   ]
-  },
-  {
-   "name": "Alabama State Championship",
-   "club": "Talladega Practical Shooters",
-   "loc": "Talladega, Alabama",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-23) lists \"2027 Alabama State USPSA Championship\" with a Apr 29, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "alabama state",
-    "al state"
-   ]
-  },
-  {
-   "name": "Georgia State Championship",
-   "club": "Iron Ridge at South River",
-   "loc": "Covington, Georgia",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-23) lists \"2027 Fall Peach Classic - Georgia State Championship\" with a Sep 24, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "georgia state",
-    "fall peach classic"
-   ]
-  },
-  {
-   "name": "Maryland State Championship",
-   "club": "Thurmont Conservation and Sportsmen Club",
-   "loc": "Thurmont, Maryland",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 8 page (read 2026-12-23) lists \"2027 CSRG Maryland State USPSA Championship\" with a Sep 10, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "maryland state",
-    "csrg"
-   ]
-  },
-  {
-   "name": "Lone Star State Championship",
-   "club": "Lake Forest Practical Shooting Club",
-   "loc": "Ladonia, Texas",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 4 page (read 2026-12-23) lists \"2027 Lone Star State Championship\" with a Jun 11, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "lone star",
-    "texas lone star"
-   ]
-  },
-  {
-   "name": "Texas IPSC Championship",
-   "club": "Lake Forest Practical Shooting Club",
-   "loc": "Ladonia, Texas",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA Area 4 page (read 2026-12-23) lists \"2027 POV Nutrition Texas IPSC Championship\" with a Mar 11, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "texas ipsc",
-    "texas state"
-   ]
-  },
-  {
-   "name": "Hawaii State Championship",
-   "club": "Valley Isle Sport Shooters Club Inc",
-   "loc": "Lahaina, Hawaii",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"VISSC 2027 USPSA Hawaii State Championship\" with a Mar 20, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "hawaii state",
-    "vissc"
-   ]
-  },
-  {
-   "name": "South Carolina Section Championship",
-   "club": "South Carolina Section",
-   "loc": "Belton, South Carolina",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"2027 South Carolina Section Championship presented by Curated Arms\" with a Apr 15, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "sc section",
-    "south carolina"
-   ]
-  },
-  {
-   "name": "Texas State Open Championship",
-   "club": "Generation Practical Shooters",
-   "loc": "Wallis, Texas",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Texas State Open Championship\" with a Apr 23, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "texas open",
-    "texas state open"
-   ]
-  },
-  {
-   "name": "Idaho Sectional Championship",
-   "club": "Idaho Society Of Practical Shooters",
-   "loc": "Nampa, Idaho",
-   "section": "Sectional",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Snake River Showdown - Idaho Sectional Championship\" with a May 14, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "snake river showdown",
-    "idaho sectional"
-   ]
-  },
-  {
-   "name": "New Hampshire State Championship",
-   "club": "Sig Sauer Academy",
-   "loc": "Epping, New Hampshire",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"New Hampshire State Championship 2027\" with a May 28, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "nh state"
-   ]
-  },
-  {
-   "name": "Maine State Championship",
-   "club": "Hampden Rifle & Pistol Club, Inc.",
-   "loc": "Hampden, Maine",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Maine State Championship: an \"IPSC style\" USPSA Match\" with a Jun 5, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "maine state"
-   ]
-  },
-  {
-   "name": "Lone Star State Steel Championship",
-   "club": "East Texas Rifle & Pistol Club",
-   "loc": "Longview, Texas",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Lone Star State Steel Championship\" with a Oct 22, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "lone star steel",
-    "steel championship"
-   ]
-  },
-  {
-   "name": "Delaware State Championship",
-   "club": "Bridgeville Gun Club",
-   "loc": "Bridgeville, Delaware",
-   "section": "State",
-   "sport": "USPSA",
-   "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"2027 Go Fast Don't Suck Delaware State USPSA Championship\" with a Oct 29, 2027 start; no end date seen, so dates are not set yet",
-   "al": [
-    "delaware state",
-    "go fast dont suck"
-   ]
-  }
- ],
- "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-23: added 8 state championships from the USPSA Area 1, 2, 4, 6 and 8 pages as read by web fetch (start dates only; some page copies were retrieved 2026-12-22). Updated 2026-12-24: added 8 more state and sectional championships from the USPSA major match list as read by web fetch (start dates only; no end dates were shown; page copy retrieved 2026-12-23)."
+  "updated": "2026-12-25",
+  "live": true,
+  "matches": [
+    {
+      "name": "LoCap Nationals",
+      "start": "2027-04-14",
+      "end": "2027-04-18",
+      "club": "Rio Salado Sportsman's Club",
+      "loc": "Mesa, Arizona",
+      "section": "National",
+      "sport": "USPSA",
+      "note": "Single Stack, Revolver, Limited 10, Production. USPSA's match list (checked 2026-12-19) now shows an Apr 14 start, matching the announcement's Apr 14-18. Confirm before travel",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "locap",
+        "lo cap",
+        "single stack nationals",
+        "revolver nationals",
+        "production nationals"
+      ]
+    },
+    {
+      "name": "World Speed Shooting Championship",
+      "start": "2027-06-09",
+      "end": "2027-06-13",
+      "club": "CMP Talladega Marksmanship Park",
+      "loc": "Talladega, Alabama",
+      "section": "National",
+      "sport": "USPSA",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "wssc",
+        "speed shooting"
+      ]
+    },
+    {
+      "name": "Carry Optics Nationals",
+      "start": "2027-06-23",
+      "end": "2027-06-27",
+      "club": "Brocks Gap Training Center",
+      "loc": "Cropwell, Alabama",
+      "section": "National",
+      "sport": "USPSA",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "co nationals",
+        "co nats",
+        "carry optic nationals"
+      ],
+      "note": "Jun 23-27 on both USPSA's announcement and match list. The match list shows the host as Pell City, Alabama; the announcement says Cropwell. Confirm before travel"
+    },
+    {
+      "name": "MultiGun Nationals",
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "club": "Forest Lake Sportsmen's Club",
+      "loc": "Forest Lake, Minnesota",
+      "section": "National",
+      "sport": "USPSA",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "multi gun",
+        "multigun"
+      ],
+      "note": "USPSA's announcement says Jul 16-18; its match list shows Jul 14-18. Confirm before travel"
+    },
+    {
+      "name": "PCC Nationals",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "club": "Forest Lake Sportsmen's Club",
+      "loc": "Forest Lake, Minnesota",
+      "section": "National",
+      "sport": "USPSA",
+      "note": "With Mini-Rifle. USPSA's announcement says Sep 17-19; its match list shows Sep 15-19. Confirm before travel",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "pcc",
+        "mini rifle"
+      ]
+    },
+    {
+      "name": "IPSC Nationals",
+      "start": "2027-09-28",
+      "end": "2027-10-03",
+      "club": "Greater Pittsburgh Gun Club",
+      "loc": "Bulger, Pennsylvania",
+      "section": "National",
+      "sport": "USPSA",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "us ipsc",
+        "ipsc nats",
+        "us nationals"
+      ],
+      "note": "USPSA's match list shows a Sep 28 start; USPSA's earlier announcement showed Sep 30. Longer window used. Confirm before travel"
+    },
+    {
+      "name": "Race Gun Nationals",
+      "start": "2027-10-13",
+      "end": "2027-10-17",
+      "club": "Brocks Gap Training Center",
+      "loc": "Cropwell, Alabama",
+      "section": "National",
+      "sport": "USPSA",
+      "note": "Limited Optics, Limited, Open. USPSA's match list shows the host range as Pell City, Alabama; the announcement says Cropwell. Confirm before travel",
+      "url": "https://uspsa.org/announcement/1051",
+      "al": [
+        "racegun",
+        "race gun",
+        "rg nationals",
+        "open nationals"
+      ]
+    },
+    {
+      "name": "Cardinal Cup",
+      "start": "2027-08-03",
+      "end": "2027-08-08",
+      "club": "Cardinal Practical Shooters",
+      "loc": "3547 County Rd 225, Marengo, Ohio",
+      "section": "Level III",
+      "sport": "USPSA",
+      "note": "USPSA lists Aug 3-8; PractiScore may show Aug 3-7. Confirmed on USPSA's listing 2026-12-07",
+      "url": "https://practiscore.com/2027-cardinal-cup/register",
+      "al": [
+        "cardinal",
+        "cup"
+      ]
+    },
+    {
+      "name": "Area 5 Championship",
+      "start": "2027-07-22",
+      "end": "2027-07-25",
+      "club": "Oak Hill Gun Club",
+      "loc": "Lyons, Michigan",
+      "section": "Area",
+      "sport": "USPSA",
+      "url": "https://practiscore.com/2027-area-5-championship",
+      "al": [
+        "area5"
+      ],
+      "note": "Confirmed on USPSA's major list and Area 5 page 2026-12-07 (2026 Cheely Custom Gunworks Area 5 is the same host). The two listings give different street numbers for the club; check before travel"
+    },
+    {
+      "name": "Buckeye Blast",
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "loc": "Marengo, Ohio",
+      "section": "Level II",
+      "sport": "USPSA",
+      "url": "https://practiscore.com/2027-ohio-state-buckeye-blast",
+      "al": [
+        "ohio state buckeye blast",
+        "buckeye"
+      ],
+      "club": "Cardinal Practical Shooters",
+      "note": "Level II, listed by USPSA as the Ohio State Buckeye Blast. Confirmed 2026-12-07"
+    },
+    {
+      "name": "Illinois Sectional",
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "loc": "Havana, Illinois",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "al": [
+        "il sectional"
+      ],
+      "club": "Central Illinois Practical Shooters",
+      "note": "USPSA lists the start date Aug 20 (Vortex Optics Illinois Sectional); the end date is from Drew's research"
+    },
+    {
+      "name": "Indiana State Championship",
+      "hint": "2026: Sep 25, Chesterton, IN",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed",
+      "al": [
+        "in state",
+        "indiana state"
+      ]
+    },
+    {
+      "name": "Kentucky Bluegrass State Championship",
+      "hint": "2026: Jun 19, Wilmore, KY",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows a Jun 18, 2027 start (listed as 2027 Bluegrass USPSA State Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "bluegrass",
+        "ky state",
+        "kentucky state"
+      ],
+      "club": "Blue Grass Sportsmen's League",
+      "loc": "Wilmore, Kentucky"
+    },
+    {
+      "name": "Michigan Sectional",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates from a USPSA listing 2026-12-07; check the PractiScore page for the registration link",
+      "al": [
+        "mi sectional"
+      ],
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "club": "Southkent Sportsmans Club",
+      "loc": "Dorr, Michigan"
+    },
+    {
+      "name": "Wisconsin Sectional Championship",
+      "hint": "2026: Oct 9, West Bend, WI",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed",
+      "al": [
+        "wi sectional"
+      ]
+    },
+    {
+      "name": "BELT Defensive Circuit Regional 1",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "loc": "Hurricane, UT",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "BELT Defensive Circuit Regional 2",
+      "start": "2027-06-03",
+      "end": "2027-06-03",
+      "loc": "Forest Lake, MN",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "PCSL Rifle Nationals",
+      "start": "2027-07-23",
+      "end": "2027-07-23",
+      "loc": "Rapid City, SD",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "BELT Defensive Circuit Regional 3",
+      "start": "2027-08-13",
+      "end": "2027-08-13",
+      "loc": "Bulger, PA",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "BELT Defensive Circuit Finale and Shoot-Off",
+      "start": "2027-09-03",
+      "end": "2027-09-03",
+      "loc": "Whitewright, TX",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "PCSL LEO 2-Gun Championship",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "loc": "Bland, MO",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "West Coast 2-Gun Championship",
+      "start": "2027-10-22",
+      "end": "2027-10-22",
+      "loc": "Richmond, CA",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "PCSL 2-Gun Nationals",
+      "start": "2027-11-05",
+      "end": "2027-11-05",
+      "loc": "Hurricane, UT",
+      "section": "Major",
+      "sport": "PCSL",
+      "url": "https://majors.pcsleague.com"
+    },
+    {
+      "name": "Northern Illinois Sectional",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "club": "Northern Illinois Section",
+      "loc": "Waterman, Illinois",
+      "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows a May 28, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "northern illinois",
+        "n il sectional"
+      ]
+    },
+    {
+      "name": "Battle for the North Coast",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "club": "Crooked Creek Pistol League",
+      "loc": "Hartsgrove, Ohio",
+      "note": "Dates unconfirmed. USPSA's match list (2026-12-19) shows an Aug 26, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "north coast"
+      ]
+    },
+    {
+      "name": "Area 4 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Area 4 USPSA/IPSC",
+      "loc": "Whitewright, Texas",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a May 13, 2027 start (listed as 2027 Area 4 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area4"
+      ]
+    },
+    {
+      "name": "Area 1 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Magic City Action Shooters",
+      "loc": "Billings, Montana",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jun 17, 2027 start (listed as 2027 Berry's Area 1 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area1"
+      ]
+    },
+    {
+      "name": "Area 8 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Ontelaunee Rod & Gun Club",
+      "loc": "New Tripoli, Pennsylvania",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jul 29, 2027 start (listed as 2027 Area 8 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area8"
+      ]
+    },
+    {
+      "name": "Area 7 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Cheshire County Action Pistol",
+      "loc": "Keene, New Hampshire",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Aug 26, 2027 start (listed as 2027 S3 Range Carts Area 7 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area7"
+      ]
+    },
+    {
+      "name": "Area 3 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Prairie Thunder",
+      "loc": "Piedmont, South Dakota",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Aug 26, 2027 start (listed as 2027 USPSA Area 3 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area3"
+      ]
+    },
+    {
+      "name": "Area 6 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Area 6 USPSA/IPSC",
+      "loc": "Talladega, Alabama",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Sep 8, 2027 start (listed as Masterpiece Arms 2027 Area 6 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area6"
+      ]
+    },
+    {
+      "name": "Area 2 Championship",
+      "section": "Area",
+      "sport": "USPSA",
+      "club": "Rio Salado Practical Pistol",
+      "loc": "Mesa, Arizona",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Nov 10, 2027 start (listed as IWI 2027 Desert Classic Area 2 Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "area2",
+        "desert classic"
+      ]
+    },
+    {
+      "name": "Florida State Championship",
+      "section": "State",
+      "sport": "USPSA",
+      "club": "Extreme GM",
+      "loc": "New Smyrna Beach, Florida",
+      "note": "Dates unconfirmed. USPSA's major match list (2026-12-22) shows a Jan 14, 2027 start (listed as 2027 USPSA Florida State Championship); no end date seen, so dates are not set yet",
+      "al": [
+        "fl state",
+        "florida state"
+      ]
+    },
+    {
+      "name": "California State Championship",
+      "club": "Richmond Rod & Gun Club",
+      "loc": "Richmond, California",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 2 page (read 2026-12-23) lists \"Return to Alcatraz - 2027 California State Championship\" with a Jun 10, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "california state",
+        "cal state",
+        "alcatraz"
+      ]
+    },
+    {
+      "name": "Colorado State Championship",
+      "club": "SoCo Practical Shooters",
+      "loc": "Colorado Springs, Colorado",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 2 page (read 2026-12-23) lists \"2027 Battle at the Peak Colorado State USPSA Championship\" with a Jul 29, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "colorado state",
+        "battle at the peak"
+      ]
+    },
+    {
+      "name": "Utah State Championship",
+      "club": "Salt Lake Practical Shooting Assn.",
+      "loc": "Salt Lake City, Utah",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 1 page (read 2026-12-23) lists \"Berry's 2027 Utah State Championship\" with a Sep 2, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "utah state"
+      ]
+    },
+    {
+      "name": "Alabama State Championship",
+      "club": "Talladega Practical Shooters",
+      "loc": "Talladega, Alabama",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-23) lists \"2027 Alabama State USPSA Championship\" with a Apr 29, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "alabama state",
+        "al state"
+      ]
+    },
+    {
+      "name": "Georgia State Championship",
+      "club": "Iron Ridge at South River",
+      "loc": "Covington, Georgia",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-23) lists \"2027 Fall Peach Classic - Georgia State Championship\" with a Sep 24, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "georgia state",
+        "fall peach classic"
+      ]
+    },
+    {
+      "name": "Maryland State Championship",
+      "club": "Thurmont Conservation and Sportsmen Club",
+      "loc": "Thurmont, Maryland",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 8 page (read 2026-12-23) lists \"2027 CSRG Maryland State USPSA Championship\" with a Sep 10, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "maryland state",
+        "csrg"
+      ]
+    },
+    {
+      "name": "Lone Star State Championship",
+      "club": "Lake Forest Practical Shooting Club",
+      "loc": "Ladonia, Texas",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 4 page (read 2026-12-23) lists \"2027 Lone Star State Championship\" with a Jun 11, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "lone star",
+        "texas lone star"
+      ]
+    },
+    {
+      "name": "Texas IPSC Championship",
+      "club": "Lake Forest Practical Shooting Club",
+      "loc": "Ladonia, Texas",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 4 page (read 2026-12-23) lists \"2027 POV Nutrition Texas IPSC Championship\" with a Mar 11, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "texas ipsc",
+        "texas state"
+      ]
+    },
+    {
+      "name": "Hawaii State Championship",
+      "club": "Valley Isle Sport Shooters Club Inc",
+      "loc": "Lahaina, Hawaii",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"VISSC 2027 USPSA Hawaii State Championship\" with a Mar 20, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "hawaii state",
+        "vissc"
+      ]
+    },
+    {
+      "name": "South Carolina Section Championship",
+      "club": "South Carolina Section",
+      "loc": "Belton, South Carolina",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"2027 South Carolina Section Championship presented by Curated Arms\" with a Apr 15, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "sc section",
+        "south carolina"
+      ]
+    },
+    {
+      "name": "Texas State Open Championship",
+      "club": "Generation Practical Shooters",
+      "loc": "Wallis, Texas",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Texas State Open Championship\" with a Apr 23, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "texas open",
+        "texas state open"
+      ]
+    },
+    {
+      "name": "Idaho Sectional Championship",
+      "club": "Idaho Society Of Practical Shooters",
+      "loc": "Nampa, Idaho",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Snake River Showdown - Idaho Sectional Championship\" with a May 14, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "snake river showdown",
+        "idaho sectional"
+      ]
+    },
+    {
+      "name": "New Hampshire State Championship",
+      "club": "Sig Sauer Academy",
+      "loc": "Epping, New Hampshire",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"New Hampshire State Championship 2027\" with a May 28, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "nh state"
+      ]
+    },
+    {
+      "name": "Maine State Championship",
+      "club": "Hampden Rifle & Pistol Club, Inc.",
+      "loc": "Hampden, Maine",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Maine State Championship: an \"IPSC style\" USPSA Match\" with a Jun 5, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "maine state"
+      ]
+    },
+    {
+      "name": "Lone Star State Steel Championship",
+      "club": "East Texas Rifle & Pistol Club",
+      "loc": "Longview, Texas",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"Lone Star State Steel Championship\" with a Oct 22, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "lone star steel",
+        "steel championship"
+      ]
+    },
+    {
+      "name": "Delaware State Championship",
+      "club": "Bridgeville Gun Club",
+      "loc": "Bridgeville, Delaware",
+      "section": "State",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major match list (read 2026-12-24) lists \"2027 Go Fast Don't Suck Delaware State USPSA Championship\" with a Oct 29, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "delaware state",
+        "go fast dont suck"
+      ]
+    },
+    {
+      "name": "Delmarva Section Championship",
+      "club": "Greater Richmond Blasters",
+      "loc": "Montpelier, Virginia",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 8 page (read 2026-12-25) lists \"2027 DELMARVA USPSA Section Championship\" with a Apr 15, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "delmarva"
+      ]
+    },
+    {
+      "name": "Alabama Section Championship",
+      "club": "Talladega Practical Shooters",
+      "loc": "Talladega, Alabama",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA Area 6 page (read 2026-12-25) lists \"2027 USPSA Alabama Section Championship\" with a Apr 29, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "al section",
+        "alabama section"
+      ]
+    },
+    {
+      "name": "Mississippi Section Championship",
+      "club": "Natural Right Firearms",
+      "loc": "Hattiesburg, Mississippi",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 6 page (read 2026-12-25) lists \"Pine Belt Classic 2027 Mississippi USPSA Section Championship\" with a May 21, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "pine belt",
+        "ms section"
+      ]
+    },
+    {
+      "name": "Great Plains Section Championship",
+      "club": "Sioux River Sportsmen's Club",
+      "loc": "Canton, South Dakota",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list (read 2026-12-25) lists \"2027 Great Plains Section Championship\" with a May 22, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "great plains"
+      ]
+    },
+    {
+      "name": "Inland Empire Sectional",
+      "club": "Eastern Wa. Practical Shooters",
+      "loc": "Benton City, Washington",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 1 page (read 2026-12-25) lists \"2027 Inland Empire Sectional\" with a May 28, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "inland empire"
+      ]
+    },
+    {
+      "name": "Georgia Section Championship",
+      "club": "Iron Ridge at South River",
+      "loc": "Covington, Georgia",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 6 page (read 2026-12-25) lists \"2027 Spring Peach Classic – Georgia Section Championship\" with a May 28, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "spring peach",
+        "ga section"
+      ]
+    },
+    {
+      "name": "Mid Atlantic Sectional",
+      "club": "Ontelaunee Rod & Gun Club",
+      "loc": "New Tripoli, Pennsylvania",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 8 page (read 2026-12-25) lists \"2027 Mid Atlantic Sectional\" with a May 28, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "mid atlantic"
+      ]
+    },
+    {
+      "name": "Western Pennsylvania Sectional",
+      "club": "Pitcairn-Monroeville Sportsmans Club",
+      "loc": "North Versailles, Pennsylvania",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 8 page (read 2026-12-25) lists \"Western Pennsylvania Sectional Match\" with a Jul 9, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "western pa",
+        "wpa sectional"
+      ]
+    },
+    {
+      "name": "Alaska Section Championship",
+      "club": "Birchwood Recreation And Shooting Park",
+      "loc": "Chugiak, Alaska",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 1 page (read 2026-12-25) lists \"2027 Alaska USPSA Section Championship hosted by BRSP\" with a Jul 15, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "alaska section"
+      ]
+    },
+    {
+      "name": "Northeast Sectional",
+      "club": "Pioneer Action Shooters",
+      "loc": "Dunbarton, New Hampshire",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 7 page (read 2026-12-25) lists \"2027 Atlas Gunworks Northeast Sectional\" with a Jul 20, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "northeast sectional"
+      ]
+    },
+    {
+      "name": "Free State Championship",
+      "club": "Millcreek Practical Shooters",
+      "loc": "De Soto, Kansas",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list (read 2026-12-25) lists \"2027 Free State USPSA Championship\" with a Aug 26, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "free state",
+        "kansas sectional"
+      ]
+    },
+    {
+      "name": "Iowa Section Championship",
+      "club": "Ankeny Ikes Practical Shooters",
+      "loc": "Elkhart, Iowa",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list (read 2026-12-25) lists \"2027 Iowa Section Championship Presented by CrossRoads Shooting Sports\" with a Sep 10, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "iowa section"
+      ]
+    },
+    {
+      "name": "Tennessee Section Championship",
+      "club": "Henry County Gun Club",
+      "loc": "Puryear, Tennessee",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 6 page (read 2026-12-25) lists \"2027 Tennessee USPSA Section Championship\" with a Sep 16, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "tn section"
+      ]
+    },
+    {
+      "name": "High Desert NM Sectional",
+      "club": "New Mexico Section",
+      "loc": "Las Cruces, New Mexico",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list and Area 2 page (read 2026-12-25) lists \"2027 High Desert NM Sectional Championship\" with a Oct 7, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "new mexico sectional",
+        "nm sectional"
+      ]
+    },
+    {
+      "name": "Carolina Classic",
+      "club": "North Carolina Section",
+      "loc": "Salisbury, North Carolina",
+      "section": "Sectional",
+      "sport": "USPSA",
+      "note": "Dates unconfirmed. USPSA major list (read 2026-12-25) lists \"The Hellhound Arms Carolina Classic\" with a Oct 7, 2027 start; no end date seen, so dates are not set yet",
+      "al": [
+        "nc section",
+        "hellhound"
+      ]
+    }
+  ],
+  "source": "Researched 2026-12-07 from USPSA's major list, Area 5 page and nationals announcement as shown in web search results (uspsa.org blocks direct reading). Where USPSA's own pages disagree, the note says so. Drew's earlier research supplied the PCSL dates and the end dates marked in notes. Updated 2026-12-19 from USPSA's major list and Area 5 page as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-22: added nationwide majors from USPSA's major list as read by web fetch (start dates only; no end dates were shown). Updated 2026-12-23: added 8 state championships from the USPSA Area 1, 2, 4, 6 and 8 pages as read by web fetch (start dates only; some page copies were retrieved 2026-12-22). Updated 2026-12-24: added 8 more state and sectional championships from the USPSA major match list as read by web fetch (start dates only; no end dates were shown; page copy retrieved 2026-12-23). Updated 2026-12-25: added 15 sectional championships from USPSA's major match list and Area pages as read by web fetch (start dates only; no end dates were shown; some page copies retrieved 2026-12-24)."
 }
